@@ -1,26 +1,264 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JEISONQUISPE</title>
+    <title>Bonie - Desarrollador Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-    <h1>Quien soy</h1>
-    <img src="foto-j.jpg" alt="">
-    <p>Soy docente del iestp ticrpao
-        en el programa de D.S.I.
-    </p>  
-    <h2>Mis proyectos</h2>  
-    <form action="">
-        <label for=""></label>
-        <input type="text">
-    </form>
+    <!-- Header y Navegación -->
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="logo.png" alt="Logo Bonie">
+                    <span>Bonie</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#proyectos">Proyectos</a></li>
+                    <li><a href="#tutoriales">Tutoriales</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
 
+    <!-- Sección Hero -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Hola, soy <span class="highlight">Bonie</span></h1>
+            <h2>Estudiante de Desarrollo de Sistemas de Información</h2>
+            <p>Apasionado por la tecnología, el desarrollo web y la creación de soluciones innovadoras.</p>
+            <div class="hero-buttons">
+                <a href="#proyectos" class="btn primary">Ver Proyectos</a>
+                <a href="#contacto" class="btn secondary">Contáctame</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="tech-icons">
+                <i class="fab fa-html5"></i>
+                <i class="fab fa-css3-alt"></i>
+                <i class="fab fa-js-square"></i>
+                <i class="fab fa-react"></i>
+                <i class="fab fa-git-alt"></i>
+                <i class="fab fa-github"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section id="proyectos" class="projects">
+        <div class="container">
+            <h2 class="section-title">Mis Proyectos</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200/4e54c8/ffffff?text=Sistema+Inventario" alt="Sistema de Inventario">
+                    </div>
+                    <div class="project-info">
+                        <h3>Sistema de Inventario</h3>
+                        <p>Sistema web para gestión de inventario desarrollado con HTML, CSS y JavaScript.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">Ver Detalles</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200/8e44ad/ffffff?text=App+Notas" alt="Aplicación de Notas">
+                    </div>
+                    <div class="project-info">
+                        <h3>Aplicación de Notas</h3>
+                        <p>Aplicación web para tomar notas con funcionalidad de guardado local.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">Ver Detalles</a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200/3498db/ffffff?text=Portfolio+Web" alt="Portfolio Web">
+                    </div>
+                    <div class="project-info">
+                        <h3>Portfolio Web</h3>
+                        <p>Diseño y desarrollo de portfolio web responsivo para un fotógrafo local.</p>
+                        <div class="project-tech">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <a href="#" class="project-link">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Tutoriales -->
+    <section id="tutoriales" class="tutorials">
+        <div class="container">
+            <h2 class="section-title">Tutoriales y Recursos</h2>
+            <div class="tutorials-grid">
+                <div class="tutorial-card">
+                    <div class="tutorial-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Guía de HTML5</h3>
+                    <p>Aprende los fundamentos de HTML5 y las mejores prácticas para estructurar contenido web.</p>
+                    <a href="#" class="tutorial-link">Leer Tutorial</a>
+                </div>
+                <div class="tutorial-card">
+                    <div class="tutorial-icon">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <h3>CSS Avanzado</h3>
+                    <p>Técnicas avanzadas de CSS para crear diseños modernos y responsivos.</p>
+                    <a href="#" class="tutorial-link">Leer Tutorial</a>
+                </div>
+                <div class="tutorial-card">
+                    <div class="tutorial-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>JavaScript ES6+</h3>
+                    <p>Explora las nuevas características de JavaScript y cómo aplicarlas en proyectos reales.</p>
+                    <a href="#" class="tutorial-link">Leer Tutorial</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Servicios -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title">Servicios Web</h2>
+            <p class="section-subtitle">Ofrezco servicios de desarrollo web para pequeñas empresas</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <h3>Desarrollo Web</h3>
+                    <p>Creación de sitios web responsivos y modernos utilizando las últimas tecnologías.</p>
+                    <ul>
+                        <li>Diseño personalizado</li>
+                        <li>Optimización para móviles</li>
+                        <li>Integración de funcionalidades</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                    </div>
+                    <h3>E-commerce</h3>
+                    <p>Desarrollo de tiendas online con carrito de compras y pasarelas de pago.</p>
+                    <ul>
+                        <li>Catálogo de productos</li>
+                        <li>Carrito de compras</li>
+                        <li>Integración con pagos</li>
+                    </ul>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Mantenimiento</h3>
+                    <p>Servicios de mantenimiento y actualización para sitios web existentes.</p>
+                    <ul>
+                        <li>Actualizaciones de seguridad</li>
+                        <li>Mejoras de rendimiento</li>
+                        <li>Soporte técnico</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contáctame</h2>
+            <p class="section-subtitle">¿Tienes un proyecto en mente? ¡Hablemos!</p>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>bonie.dev@example.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Ubicación</h3>
+                            <p>Ciudad, País</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Asunto" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Mensaje" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn primary">Enviar Mensaje</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
     <footer>
-        <div>
-            <div>contacto</div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="Logo Bonie">
+                    <span>Bonie</span>
+                </div>
+                <p>Desarrollador Web & Estudiante de Sistemas de Información</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Bonie. Todos los derechos reservados.</p>
+            </div>
         </div>
     </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
